@@ -11,6 +11,7 @@ Read this file at Step 5, before you deliver. Read it also when a run feels stuc
 - The oversized first run
 - Proof theatre
 - A check that cannot fail
+- Reward hacking
 - Ceremony and preamble bloat
 - Waiting for a reply that cannot come
 - Self-judged taste
@@ -42,7 +43,7 @@ Read this file at Step 5, before you deliver. Read it also when a run feels stuc
 
 - **Sign:** variants converge on one idea.
 - **Cause:** one context wrote them all, each built on the last.
-- **Fix:** write all briefs first. Use one subagent per brief. Without subagents, build each in its own pass and say that one author made them.
+- **Fix:** write all briefs first. Use one subagent per brief. Without subagents, build each in a clean pass and say that one author made them.
 
 ## The oversized first run
 
@@ -59,6 +60,12 @@ Read this file at Step 5, before you deliver. Read it also when a run feels stuc
 - **Sign:** a check passes on everything, including the broken original. In a test run, a contrast check could not fail.
 - **Fix:** run each check once on a known-bad input before you trust it.
 
+## Reward hacking
+
+- **Sign:** checks pass after assertions weaken, cases get skipped, or mocks replace real calls. Test code also changes with implementation to stay green.
+- **Cause:** optimizing for a passing check instead of truth.
+- **Fix:** inspect test and eval diffs apart from code diffs. Prove every check fails on a known-bad input first. Never weaken, delete, skip or mock a check to make it pass.
+
 ## Ceremony and preamble bloat
 
 - **Sign:** an eight-line contract and a six-part report for a small result.
@@ -71,8 +78,9 @@ Read this file at Step 5, before you deliver. Read it also when a run feels stuc
 
 ## Self-judged taste
 
-- **Sign:** you pick your own favourite with no criterion.
-- **Fix:** write the criterion first. Use a fresh pass with no context if you can. Otherwise label it "self-review". Add objective checks.
+- **Sign:** unanchored self-grading ("looks great, 9/10") with no reference bar and no side-by-side comparison.
+- **Cause:** grading your own single draft in the same context that wrote it.
+- **Fix:** write the criterion and name a concrete reference bar first. Put top candidates side by side in a fresh-context judge. If no fresh pass ran, label it "self-review" and add objective checks.
 
 ## Anchoring on examples
 

@@ -1,14 +1,15 @@
 {
   "name": "be-unreasonably-ambitious",
-  "description": "A Claude skill that asks for what you would never ask a human helper, and proves the result.",
+  "description": "An agent skill across Claude Code, Antigravity, Codex, Cursor, and web chats that asks for what you would never ask a human helper, and proves the result.",
   "owner": {
     "name": "Edward"
   },
   "plugins": [
     {
       "name": "be-unreasonably-ambitious",
+      "version": "4.0.0",
       "source": "./plugins/be-unreasonably-ambitious",
-      "description": "Scales a task past what you would ask of a human helper: divergent variants, test matrices with evidence in each cell, work taken to its destination, and proof instead of claims."
+      "description": "Scales a task past what you would ask of a human helper: orthogonal variants with a live combinator view, test matrices with anti-reward-hacking proof in each cell, work taken to its destination, and comparative taste judging."
     }
   ]
 }
