@@ -1,5 +1,14 @@
 # Changelog
 
+## 4.1.0
+- Added `references/thinking-engines.md` with four Step 2 / Step 4 engines:
+  - **Engine 1 (Out-of-the-Box and Lateral Thinking):** Implicit-Rule Inversion, `Po -> Movement -> Operating Principle -> Concept Fan` (extending `lateral-thinking` MIT by `ysskrishna` and Edward de Bono), and an Anti-Mode-Collapse Tail Filter reserving at least 2 variant slots for non-obvious (<10% default likelihood) approaches.
+  - **Engine 2 (Abstract Thinking):** Hayakawa / Bret Victor Ladder of Abstraction (`Step Up -> Step Across -> Step Down`) and First-Principles Strip down to hard constraints.
+  - **Engine 3 (Cross-Domain Mechanism Transfer):** TRIZ-style concrete mechanism imports (never loose metaphors) and compact 2x2 or 3x3 morphological grids.
+  - **Engine 4 (Adversarial Pre-Mortem and Multi-Lens Council):** 60-second hostile pre-mortem and 3 orthogonal stakeholder lenses before locking the winner.
+- Wired `references/thinking-engines.md` into `SKILL.md` (`Where the detail is`, Step 2 Altitude/Range/Diverge triggers, Step 4 pre-lock stress test, and `metadata` version/credits) while keeping `SKILL.md` lean via progressive disclosure.
+- Updated `README.md` with v4.1.0 details, `lateral-thinking` (`ysskrishna`, MIT) attribution, and a **Pairs Well With** companion skills guide; bumped `plugin.json` and `marketplace.json` to `4.1.0`.
+
 ## 4.0.0
 - Attribution fix: credited Thorsten Ball (`@thorstenball`, 23 Oct 2026, `https://x.com/i/status/2113647306998264109`) for the "Don't forget: you're no longer working with humans" ("Be unreasonable") post in `SKILL.md`, `README.md`, and `docs/sources.md`.
 - Cross-model and multi-agent portability: updated `SKILL.md`, `README.md`, and manifests for Antigravity, Claude Code, Codex, Cursor, and web chats, with clear install paths and clean-pass fallbacks when subagents are unavailable.
