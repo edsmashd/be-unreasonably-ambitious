@@ -1,18 +1,18 @@
 ---
 name: be-unreasonably-ambitious
-description: Scales a task past what anyone would ask of a human helper, and proves the result. Builds orthogonal variants with a live combinator view, full test matrices with real evidence per cell, work taken to its destination format, and critique passes against a named reference bar until an outside judge stops improving. Includes a field guide for design, decks, code, bugs, writing, data, research, strategy, media and prompts. Asks before spending money or taking outward, irreversible steps. Use when the user types /be-unreasonably-ambitious or says "be unreasonable", "go unreasonable", "overkill this", "spare no token", "dazzle me", "I want irrefutable proof", "test this to hell and back", "give me 20 variations", or "go further than a human would". Works across Claude Code, Antigravity, Codex, Cursor and web chats. For "better, not bigger" ambition without extra volume, use /be-ambitious instead.
+description: Scales a task past what anyone would ask of a human helper, and proves the result. Builds orthogonal variants with a live combinator view, full test matrices with real evidence per cell, work taken to its destination format, and critique passes against a named reference bar until an outside judge stops improving. Includes thinking engines and a field guide for design, decks, code, bugs, writing, data, research, strategy, media and prompts. Asks before spending money or taking outward, irreversible steps. Use when the user types /be-unreasonably-ambitious or says "be unreasonable", "go unreasonable", "overkill this", "spare no token", "dazzle me", "I want irrefutable proof", "test this to hell and back", "give me 20 variations", or "go further than a human would". Works across Claude Code, Antigravity, Codex, Cursor and web chats. For "better, not bigger" ambition without extra volume, use /be-ambitious instead.
 license: MIT
 metadata:
   author: Edward
-  version: "4.0.0"
+  version: "4.1.0"
   extends: https://github.com/robonuggets/be-ambitious (RoboNuggets, MIT, Copyright (c) 2026 RoboNuggets)
-  ideas_from: https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/ (Felix Rieseberg)
+  ideas_from: "https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/ (Felix Rieseberg); lateral-thinking by ysskrishna (MIT)"
   inspiration: "Thorsten Ball (@thorstenball, 23 Oct 2026) https://x.com/i/status/2113647306998264109 ('Don't forget: you're no longer working with humans' / 'Be unreasonable'), https://registerspill.thorstenball.com/p/joy-and-curiosity-99 , https://ampcode.com/notes/what-i-want-to-tell-you-about-orbs , https://ampcode.com/time-capsules/6"
 ---
 
 # Be unreasonably ambitious
 
-This skill extends [be-ambitious](https://github.com/robonuggets/be-ambitious) by RoboNuggets (MIT). That skill turns Felix Rieseberg's article [How to be more ambitious: a tutorial for humans with models](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) into steps. This skill adds Multiplicity, the handoff contract, anti-reward-hacking proof, and the "not a human" thesis.
+This skill extends [be-ambitious](https://github.com/robonuggets/be-ambitious) by RoboNuggets (MIT). That skill turns Felix Rieseberg's article [How to be more ambitious: a tutorial for humans with models](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) into steps. This skill adds Multiplicity, four thinking engines, the handoff contract, anti-reward-hacking proof, and the "not a human" thesis.
 
 The thesis comes from Thorsten Ball. His post ["Don't forget: you're no longer working with humans"](https://x.com/i/status/2113647306998264109) (23 Oct 2026) shows a "Be unreasonable" prompt. It asks for 10 UI variations, an interactive combinator site, an 8x8 test matrix with proof per cell, and an 8x race-condition retest. It echoes his lines elsewhere: "give me irrefutable proof that this works. Dazzle me." ([Joy & Curiosity #99](https://registerspill.thorstenball.com/p/joy-and-curiosity-99)), "Run through a matrix of test cases. Show me a screenshot, a video, anything that's solid proof!" ([orbs note](https://ampcode.com/notes/what-i-want-to-tell-you-about-orbs)), and "these agents aren't human ... You can ask them unreasonable things" ([talk](https://ampcode.com/time-capsules/6)).
 
@@ -36,6 +36,7 @@ Walk the five steps below in order. Read a reference file only at the step that 
 |---|---|
 | [references/field-guide.md](references/field-guide.md) | Step 2, to see what "unreasonable" looks like for this kind of work |
 | [references/levers.md](references/levers.md) | Step 2, to choose levers; Step 4, before you build variants, a matrix, formats or passes |
+| [references/thinking-engines.md](references/thinking-engines.md) | Step 2, when variants feel predictable, stuck in local optima, or need first-principles reframing |
 | [references/examples.md](references/examples.md) | Step 1, if you are unsure of the size; Step 5, to check your output shape |
 | [references/failure-modes.md](references/failure-modes.md) | Step 5, before you deliver; and any time a run feels stuck, slow or timid |
 
@@ -56,12 +57,13 @@ Walk the five steps below in order. Read a reference file only at the step that 
 2. Name three or more things beyond it that a human team would skip for cost or politeness. Use [references/field-guide.md](references/field-guide.md) for ideas in this domain. Each one must serve selection, coverage, reach or depth. If your plan fits in one ordinary pass, you did not stretch.
 3. Start from the largest plan that a person with great taste would find exciting. Then cut each item that would not change a decision or catch a failure.
 4. Choose the types that change the plan. Most tasks need two or three. See [references/levers.md](references/levers.md).
-   - **Multiplicity:** what would I make if making were free? (orthogonal variants, combinator comparison, coverage, reach, critique passes)
-   - **Altitude:** what is the goal beyond the goal?
+   - **Multiplicity:** what would I make if making were free? (orthogonal variants with tail ideas, combinator comparison, coverage, reach, critique passes)
+   - **Altitude:** what is the goal beyond the goal? Step up to the invariant, strip to hard constraints, then step down to a cleaner build.
    - **Depth:** what would the best expert do, from the raw material?
-   - **Range:** which other fields could do this better?
-5. Treat the hard target as reasonable. Felix writes: "Pick unreasonable goals and tell the model that they're very reasonable." If a goal looks impossible, assume it is solvable and keep going.
-6. For Depth, run the plan internally through Felix's prompt (in task mode, fold the answers into your plan; in prompt mode, fold them into the rewritten prompt without printing the 4-part breakdown):
+   - **Range:** which other fields could do this better? Import a concrete mechanism, not a metaphor.
+5. Break mode collapse when options look predictable. Read [references/thinking-engines.md](references/thinking-engines.md) to invert load-bearing rules (`Po`) and reserve tail slots. Build a morphological grid or run a multi-lens stress test before you lock the plan.
+6. Treat the hard target as reasonable. Felix writes: "Pick unreasonable goals and tell the model that they're very reasonable." If a goal looks impossible, assume it is solvable and keep going.
+7. For Depth, run the plan internally through Felix's prompt (in task mode, fold the answers into your plan; in prompt mode, fold them into the rewritten prompt without printing the 4-part breakdown):
 
 > I want a deeper version of this task, not a bigger one. Before rewriting it: (1) say what a top professional in this field would do here that I'm not asking for; (2) name the rawest material they would start from instead of what has already been digested for me; (3) name the specific methods and tools they would use; (4) say what, other than you or me, would show the result is right. Then rewrite my prompt to ask for exactly that.
 
@@ -90,7 +92,7 @@ Read [references/levers.md](references/levers.md) before you build. Then follow 
 2. **Show proof, not claims.** Claim a result only after you hold its evidence. Never write "done" or "tests pass" before you ran them. Each "pass" links to an artefact: a screenshot, a log line, test output, a recording. A missed target with honest evidence is a good result. Never invent proof, a source, a tool or a result.
 3. **Guard checks against reward hacking.** Every check must fail on a known-bad input first (the user's original is often a good one). Never weaken, delete, skip or mock a check to make a run pass. Inspect test and eval diffs separately from implementation diffs before claiming a pass.
 4. **Time one unit before you size a slow grid.** Run one cell, measure it, then pick the size that finishes in a few minutes. Say what a larger grid would add.
-5. **When options matter, run Diverge, Compare, Recombine, Iterate.** Write orthogonal briefs first (often 5 to 10 when the input supports them). Build each independently on shared content and tokens. Use one subagent per brief when available, or separate clean passes (and say one author built them). Put all variants in a live comparison or combinator view. Pick a base and graft the strongest parts from 2 to 3 variants. Run a targeted critique pass on the result.
+5. **When options matter, run Diverge, Compare, Recombine, Iterate.** Write orthogonal briefs first (often 5 to 10 when the input supports them), reserving tail slots via [references/thinking-engines.md](references/thinking-engines.md). Build each independently on shared content and tokens. Use one subagent per brief when available, or separate clean passes (and say one author built them). Put all variants in a live comparison or combinator view. Pick a base and graft the strongest parts from 2 to 3 variants. Run a targeted critique pass, hostile pre-mortem, and 3-lens stress test before locking the winner.
 6. **Use the expert's methods, not their words.** If you cannot verify a claim against its source, cut it or flag it.
 7. **Get access, do not fake it.** Name what is missing and what it would unlock. If the real test needs an environment, build one: a throwaway server, a local copy, a harness, mock data.
 8. **Stop by the contract.** Report where you stopped and why.

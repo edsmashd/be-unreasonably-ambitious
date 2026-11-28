@@ -1,10 +1,10 @@
 {
   "name": "be-unreasonably-ambitious",
-  "version": "4.0.0",
-  "description": "Scales a task past what you would ask of a human helper: orthogonal variants with a live combinator view, test matrices with anti-reward-hacking proof in each cell, work taken to its destination, and comparative taste judging.",
+  "version": "4.1.0",
+  "description": "Scales a task past what you would ask of a human helper: orthogonal variants with lateral and first-principles thinking engines, live combinator views, test matrices with anti-reward-hacking proof, work taken to its destination, and comparative taste judging.",
   "author": {
     "name": "Edward"
   },
   "license": "MIT",
-  "keywords": ["ambition", "agents", "verification", "variants", "combinator", "skills"]
+  "keywords": ["ambition", "agents", "verification", "variants", "combinator", "skills", "lateral-thinking", "first-principles"]
 }
