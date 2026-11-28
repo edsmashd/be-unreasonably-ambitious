@@ -12,6 +12,7 @@ The skill was built by using it. The last round ran `/be-unreasonably-ambitious`
 | v2.2 | Design and article reruns on v2.1. The stretch test worked. Verification found most of the real defects: a 360px overflow, a clipped Delete button, a fake shortcut hint, a hidden second data corruption, and four bad claims. One of those claims was a number the agent had invented. |
 | v3 | **The skill on itself.** See below. |
 | v3.1 | Three fixes flagged by the judges, confirmed by a targeted check. |
+| v4.0 | Located the `@thorstenball` source post; added cross-agent portability, Diverge-Compare-Recombine-Iterate combinator loop, anti-reward-hacking diff/check guards, comparative taste adjudication against a reference bar, and the Presentations / Decks field-guide entry. |
 
 ## The v3 run
 

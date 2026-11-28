@@ -8,7 +8,7 @@ Read this file at Step 2 to choose levers, and at Step 4 before you build. Each 
 - Altitude: the ladder
 - Depth: work from the raw material
 - Range: bring in other fields
-- When there is no user to judge taste
+- Comparative taste adjudication
 
 ## Choose the type
 
@@ -25,22 +25,22 @@ Multiplicity is what this skill adds to Felix Rieseberg's types. It has four lev
 
 ### Variants
 
-Use variants for taste problems: design, copy, naming, architecture. On a small input, variants add less than coverage. Make only as many as the input can honestly support.
+Use variants for taste problems: design, decks, copy, naming, architecture. On a small input, variants add less than coverage. Make only as many as the input can honestly support.
 
-Diverge before you generate:
+Run the four-stage loop: **Diverge, Compare, Recombine, Iterate**.
 
-1. **Write one short brief per variant.** Give each brief a different core idea: a principle, a constraint or an exemplar. Vary the interaction model, the structure or the tone, not only the layout or the colour. Sample briefs: "Remove until it hurts." "Playful and physical, one accent colour." "Data-dense: everything on one screen." If you name an exemplar, use its real methods, not only its name.
-2. **Check the briefs.** If two briefs differ only in colour, size or wording, merge them. Keep writing briefs until new ones stop being truly different. That point is the right count.
-3. **Build on a shared base.** Use the same content and the same tokens in every variant. Then the best parts are easy to merge.
-4. **Keep the builds independent.**
+1. **Diverge with orthogonal briefs.** Write one short brief per variant before building any of them (often 5 to 10 when the input supports them). Vary the architecture, interaction model, narrative arc or visual grammar, not only colour or wording. Sample briefs: "Remove until it hurts." "Playful and physical, one accent colour." "Data-dense: everything on one screen." Merge near-duplicates before you build. Build on shared content and tokens so parts swap cleanly.
+2. **Keep the builds independent.**
    - With subagents: give each brief to its own subagent. Do not show a subagent the other variants.
-   - Without subagents: write all briefs first. Build each one in its own pass. Do not copy from earlier builds. Say in the report that one author made all variants.
-5. **Judge all variants with the same judge.** Then combine the best parts. If the user can reply, let them name parts to combine. In a one-shot run, merge them yourself and say which part came from which variant.
+   - Without subagents: write all briefs first. Build each one in a clean pass. Do not copy from earlier builds. Say in the report that one author made all variants.
+3. **Compare in a live combinator view.** Put every variant at real size on one comparison page, labelled with its brief. For UI, decks or modular parts, add a live combinator toggle. Let users or judges mix parts across variants live. Open and inspect every frame: blank renders are common.
+4. **Recombine from 2 to 3 winners.** Judge all variants against the same criterion and a named reference bar. Pick a strong base, then graft the sharpest parts from 2 to 3 other variants onto it (for example: structure from A, navigation from B, headline framing from C). Name which variant supplied each part.
+5. **Iterate on the merged build.** Run a targeted second pass using fresh critique against the reference bar, then re-run every objective check.
 
 Judge:
-- A comparison page with every variant at real size, on the same content, each labelled with its brief. Open it and look. Blank frames are common.
-- For UI, add cheap objective checks: overflow at narrow widths, labels, contrast, tap-target size, visible focus, clipping. Run each check on the user's original first. If the original passes a check it should fail, the check is broken.
-- For copy, write the criterion first (for example: true, specific, makes a stranger click). See "When there is no user to judge taste" below.
+- The comparison or combinator view at real size, plus the recombined winner after the critique pass.
+- For UI and decks, add cheap objective checks: overflow at narrow widths, clipping, overlapping shapes, labels, contrast, tap-target size, visible focus. Run each check on the user's original first. If the original passes a check it should fail, the check is broken.
+- For copy, write the criterion and reference bar first (for example: true, specific, makes a stranger click). See "Comparative taste adjudication" below.
 
 ### Coverage
 
@@ -57,21 +57,21 @@ For systems:
 3. Build the grid. Cut a cell only with a stated reason.
 4. Run every cell that remains. Each cell links to real evidence: a log line, a screenshot path or a test ID.
 5. Mark a cell you could not run "not run", with the reason.
-6. Prove each check can fail. Run it on a known-bad input. The unfixed code is often the best one.
+6. Guard against reward hacking. Run each check on a known-bad input first (the unfixed code is often best). Never weaken, delete, skip or mock a check to turn it green. Inspect test and eval diffs apart from code diffs.
 7. Try to break the result on purpose. Choose the tools that fit the cause: stress runs, fuzzing, a debugger, or log analysis. These are options, not a checklist.
 
-Judge: the matrix, with evidence in each cell and a summary row.
+Judge: the matrix, with evidence in each cell, known-bad proof, clean test diffs and a summary row.
 
 ### Reach
 
 Use reach for work that must land somewhere.
 
-1. Find the destination first: the user's site, channel, repo or deck.
+1. Find the destination first: the user's site, channel, repo or slide tool.
 2. Make the formats that destination needs, finished to its standard. A copywriter delivers text. You can deliver the text, the publish-ready page and the explainer, if the destination needs them.
 3. Stop at the destination. Do not make formats nobody asked for or will use.
 4. Ask first if a format needs a paid tool or publishes anything.
 
-Judge: each format works in its real destination. A page renders on a phone. A video plays. A post fits the channel limits.
+Judge: each format works in its real destination. A page renders on a phone. A deck exports cleanly with zero overflow. A video plays. A post fits the channel limits.
 
 ### Passes
 
@@ -79,7 +79,7 @@ Use passes for any work the judge can score. Make, critique, remake. Spare no to
 
 Stop when the judge passes, or when two passes in a row give no measurable gain. For a pass/fail judge, "no gain" means no new failure found.
 
-Judge: the score improves between passes.
+Judge: the score improves between passes against the named reference bar.
 
 ## Altitude
 
@@ -107,11 +107,11 @@ Go one level below the task: to the raw data, the real tools and the underlying 
 3. Do, do not play. Do what the field does, with its tools. Changing the vocabulary without changing the method is role play.
 4. With subagents, give each field its own agent and run them in parallel.
 
-## When there is no user to judge taste
+## Comparative taste adjudication
 
-Self-review is weak. Make it as honest as you can:
+Unanchored self-grading ("looks clean, 9 out of 10") flatters weak work. Make taste checks comparative and anchored:
 
-1. Write the criterion before you look at the variants.
-2. If you can start a fresh pass or subagent with no context, give it only the criterion and the variants. Let it pick.
-3. If you cannot, score each variant against the written criterion. Label the result "self-review" in the report.
+1. Write the criterion before viewing variants. Name a concrete reference bar (an exemplar, the live baseline or an industry benchmark).
+2. Put top candidates side by side (unlabelled if possible) in a fresh subagent or clean session. Ask it to pick against the criterion and reference bar, list flaws, and name parts to graft.
+3. Without a fresh context, compare top candidates head to head against the reference bar yourself. Label the verdict "self-review" in the report.
 4. Add objective checks wherever you can. They do not depend on taste.

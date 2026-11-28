@@ -1,6 +1,6 @@
 # Sources and credits
 
-Every quote below was checked against the fetched source on 26 Oct 2026. Lines that could not be checked are marked.
+Every quote below was checked against the cited source.
 
 ## be-ambitious, by RoboNuggets (the base)
 
@@ -17,10 +17,12 @@ https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-m
 - The "deeper, not bigger" prompt, verbatim:
   > I want a deeper version of this task, not a bigger one. Before rewriting it: (1) say what a top professional in this field would do here that I'm not asking for; (2) name the rawest material they would start from instead of what has already been digested for me; (3) name the specific methods and tools they would use; (4) say what, other than you or me, would show the result is right. Then rewrite my prompt to ask for exactly that.
 
-  Note: the be-ambitious skill (and our v2.2) dropped "instead of what has already been digested for me". v3 restores it.
+  Note: the be-ambitious skill (and our v2.2) dropped "instead of what has already been digested for me". v3 restored it.
 
 ## Thorsten Ball (the "not a human" framing)
 
+- X post (23 Oct 2026), https://x.com/i/status/2113647306998264109 (`@thorstenball`):
+  "Don't forget: you're no longer working with humans" (with the screenshot titled "Be unreasonable" showing prompts for 10 UI variations like Apple/Google/Teenage Engineering plus an interactive combinator site, an 8x8 test matrix with proof per cell, and an 8x race-condition retest). This post started the skill. The public post was identified for the v4.0.0 credit.
 - Joy & Curiosity #99 (12 Sep 2026), https://registerspill.thorstenball.com/p/joy-and-curiosity-99 :
   "give me irrefutable proof that this works. Dazzle me. Give me a video as proof, or something."
 - "What I want to tell you about orbs", https://ampcode.com/notes/what-i-want-to-tell-you-about-orbs :
@@ -28,15 +30,7 @@ https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-m
 - "How Thorsten Ball Uses Amp" (talk, 13 Oct 2026), https://ampcode.com/time-capsules/6 :
   "these agents aren't human", "Give me 20 variations of this", "You can ask them unreasonable things".
 
-## The "Be unreasonable" post (not located)
-
-The skill began from a post titled "Be unreasonable", not checked against a public source. Its lines include
-"Spare no token. Record a demo video.", "Give me an 8x8 test matrix", "Give me 10 variations of this UI" and
-"What would Rasmus Andersson do?". The post mentions Amp, so it is probably by Thorsten Ball, but we could not find it.
-Searched: the Register Spill archive and Joy & Curiosity #92 to #103, ampcode.com notes and news, thorstenball.com,
-and exact-phrase web searches (x.com is not readable without login). If you know the link, please open an issue.
-
-## Anthropic skill authoring guidance (used as a judge)
+## Agent skill authoring guidance (used as a judge)
 
 - Best practices: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices
 - Overview: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview
@@ -47,7 +41,7 @@ and exact-phrase web searches (x.com is not readable without login). If you know
 
 Rules applied: name of up to 64 lowercase letters, digits and hyphens; description in the third person, saying what
 and when, at most 1,024 characters; SKILL.md body under 500 lines and about 5k tokens; reference files one level deep,
-with a table of contents when over 100 lines; no caps-lock ALWAYS/NEVER.
+with a table of contents when over 100 lines; no caps-lock ALWAYS/NEVER; portable across Antigravity, Claude Code, Codex, Cursor, and web chats.
 
 The claude.ai Help Center says the description has a "200 characters maximum". The API docs say 1,024. Skills uploaded
 to claude.ai with descriptions near 1,000 characters work in practice, so this skill uses the 1,024 limit.
