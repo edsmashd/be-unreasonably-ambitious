@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "be-unreasonably-ambitious",
-      "version": "4.1.0",
+      "version": "4.2.0",
       "source": "./plugins/be-unreasonably-ambitious",
       "description": "Scales a task past what you would ask of a human helper: orthogonal variants with lateral and first-principles thinking engines, live combinator views, test matrices with anti-reward-hacking proof, work taken to its destination, and comparative taste judging."
     }

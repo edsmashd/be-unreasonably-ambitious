@@ -4,9 +4,9 @@ description: Scales a task past what anyone would ask of a human helper, and pro
 license: MIT
 metadata:
   author: Edward
-  version: "4.1.0"
+  version: "4.2.0"
   extends: https://github.com/robonuggets/be-ambitious (RoboNuggets, MIT, Copyright (c) 2026 RoboNuggets)
-  ideas_from: "https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/ (Felix Rieseberg); lateral-thinking by ysskrishna (MIT)"
+  ideas_from: "https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/ (Felix Rieseberg); lateral-thinking by ysskrishna (MIT); first-principles-thinking protocols (Delete First, Socratic Assumption Audit, Five Whys, Bedrock Reconstruction)"
   inspiration: "Thorsten Ball (@thorstenball, 23 Oct 2026) https://x.com/i/status/2113647306998264109 ('Don't forget: you're no longer working with humans' / 'Be unreasonable'), https://registerspill.thorstenball.com/p/joy-and-curiosity-99 , https://ampcode.com/notes/what-i-want-to-tell-you-about-orbs , https://ampcode.com/time-capsules/6"
 ---
 
@@ -58,10 +58,10 @@ Walk the five steps below in order. Read a reference file only at the step that 
 3. Start from the largest plan that a person with great taste would find exciting. Then cut each item that would not change a decision or catch a failure.
 4. Choose the types that change the plan. Most tasks need two or three. See [references/levers.md](references/levers.md).
    - **Multiplicity:** what would I make if making were free? (orthogonal variants with tail ideas, combinator comparison, coverage, reach, critique passes)
-   - **Altitude:** what is the goal beyond the goal? Step up to the invariant, strip to hard constraints, then step down to a cleaner build.
+   - **Altitude:** what is the goal beyond the goal? Question whether the requirement should exist at all (delete first), audit assumptions to hard truths, then rebuild cleaner.
    - **Depth:** what would the best expert do, from the raw material?
    - **Range:** which other fields could do this better? Import a concrete mechanism, not a metaphor.
-5. Break mode collapse when options look predictable. Read [references/thinking-engines.md](references/thinking-engines.md) to invert load-bearing rules (`Po`) and reserve tail slots. Build a morphological grid or run a multi-lens stress test before you lock the plan.
+5. Break mode collapse when options look predictable or bloated. Read [references/thinking-engines.md](references/thinking-engines.md) and pick only the 1 or 2 engines that break the stated bottleneck (invert load-bearing rules, delete unnecessary requirements and rebuild from first principles, import a cross-domain mechanism, or run a pre-mortem). In prompt mode, translate those 1 or 2 moves into plain task instructions without dumping framework jargon or stacking all four engines.
 6. Treat the hard target as reasonable. Felix writes: "Pick unreasonable goals and tell the model that they're very reasonable." If a goal looks impossible, assume it is solvable and keep going.
 7. For Depth, run the plan internally through Felix's prompt (in task mode, fold the answers into your plan; in prompt mode, fold them into the rewritten prompt without printing the 4-part breakdown):
 
