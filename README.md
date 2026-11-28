@@ -1,4 +1,4 @@
-# Be Unreasonably Ambitious (v4.1.0)
+# Be Unreasonably Ambitious (v4.2.0)
 
 **An agent skill that asks for what you would never ask a human helper, and proves the result.**
 
@@ -13,7 +13,7 @@ It is not about volume. Ten weak variants are worse than three strong ones. Ever
 ## What it does
 
 - **Diverge, Compare, Recombine, Iterate.** Writes orthogonal briefs (often 5 to 10 when the input supports them) before building any variant, builds each in isolation on shared content and tokens, renders them side by side in a live comparison or combinator view, grafts the strongest parts from 2 to 3 variants onto a base, and runs a targeted critique pass on the merged build.
-- **Four thinking engines (`references/thinking-engines.md`).** Escapes predictable middle-of-the-distribution ideas using lateral rule inversion (`Po -> Movement -> Principle -> Concept Fan`) and a <10% tail filter, ladder-of-abstraction and first-principles stripping, TRIZ cross-domain mechanism transfer with morphological grids, and a 60-second hostile pre-mortem plus 3-lens council before locking winners.
+- **Four thinking engines (`references/thinking-engines.md`).** Escapes predictable middle-of-the-distribution ideas using lateral rule inversion (`Po -> Movement -> Principle -> Concept Fan`) and a <10% tail filter, full first-principles deconstruction (Delete First, Three-Bucket Assumption Audit, Five Whys, Bedrock Reconstruction, and the Abstraction Ladder), TRIZ cross-domain mechanism transfer with morphological grids, and a 60-second hostile pre-mortem plus 3-lens council before locking winners.
 - **Matrices with anti-reward-hacking proof.** Names the axes, times one cell, and sizes the grid to finish in minutes. Links every cell to a log line, screenshot or test ID. Runs every check on a known-bad input first, never weakens, skips or mocks checks to pass, and inspects test and eval diffs separately from code diffs.
 - **Comparative taste adjudication.** Replaces unanchored self-grading with side-by-side comparison against a concrete reference bar in a fresh-context judge (or explicitly marked "self-review" when no fresh pass is available).
 - **Work taken to its destination.** Finds where the work lands (WordPress blocks, the repo, PowerPoint/Slides decks) and finishes it there. Stops at the destination and makes no unasked formats.

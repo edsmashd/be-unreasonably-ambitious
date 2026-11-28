@@ -6,14 +6,14 @@ Read this file at Step 2 when variants feel predictable, stuck in a local optimu
 
 - Guardrail: concrete artifacts, real judges
 - Engine 1: Out-of-the-box and lateral thinking
-- Engine 2: Abstract thinking (ladder and first principles)
+- Engine 2: First principles and abstraction ladder
 - Engine 3: Cross-domain mechanism transfer
 - Engine 4: Adversarial pre-mortem and multi-lens council
 - Trigger guide
 
 ## Guardrail: concrete artifacts, real judges
 
-Thinking engines produce genuinely orthogonal, higher-ceiling options, not abstract philosophy. Pick the 1 to 2 engines that break the stated bottleneck; do not stack all four into one prompt or plan. Every abstract move must land back on a concrete artifact and face the Step 4 judge. Skip these engines when the task is trivial or one check proves a known fix.
+Thinking engines produce genuinely orthogonal, higher-ceiling options, not abstract philosophy. Pick the 1 to 2 engines that break the stated bottleneck; do not stack all four into one prompt or plan. In prompt mode, translate those 1 or 2 moves into plain, concrete instructions and keep framework labels (`Engine 1`, `Po`, `Hayakawa`, `Five Whys`) out of the rewritten prompt. Every abstract move must land back on a concrete artifact and face the Step 4 judge. Skip these engines when the task is trivial or one check proves a known fix.
 
 ## Engine 1: Out-of-the-box and lateral thinking
 
@@ -43,21 +43,38 @@ Default LLM outputs cluster in the predictable center. Filter out the middle bef
 2. Drop near-clones from the predictable center.
 3. Reserve at least 2 variant slots for tail approaches (<10% default likelihood) that can still pass the judge.
 
-## Engine 2: Abstract thinking (ladder and first principles)
+## Engine 2: First principles and abstraction ladder
 
-Credits: S.I. Hayakawa's ladder of abstraction and Bret Victor's design ladders.
+Credits: Aristotle's first-principles method, Elon Musk's Delete-First engineering rule, Socratic assumption audits, S.I. Hayakawa's ladder of abstraction, and Bret Victor's design ladders.
+
+### Phase 0: Delete First (Question the Requirement)
+
+Before stretching or optimizing, test whether the requirement, step, or feature should exist at all. Never optimize or scale something that should not exist.
+
+1. Ask: what happens if we remove this screen, layer, step, or feature completely?
+2. If deletion still hits the real goal with less friction, build a lean **deletion variant** (zero-wizard, zero-config, or zero-middleware) and race it head-to-head against the additive builds.
+
+### Three-Bucket Assumption Audit and Five Whys
+
+Strip inherited habits before designing:
+
+1. List the constraints baked into the request and sort each into one of three buckets:
+   - **Hard truths:** physics, math, latency, law, budget, or user time.
+   - **Soft conventions:** industry defaults or "how we always do it" habits.
+   - **Unverified beliefs:** guesses masquerading as facts.
+2. Run a fast **Five Whys** drill on any defended rule in buckets 2 or 3 until you hit a hard truth or expose a phantom constraint you can drop.
+
+### Bedrock Reconstruction
+
+1. Clear the slate down to verified **hard truths** only.
+2. Rebuild at least 1 clean variant upward from bedrock alone, without copying existing templates.
+3. Race the bedrock build head-to-head against the conventional variant in Step 4.
 
 ### Step Up, Step Across, Step Down
 
 1. **Step up:** lift from the literal artifact ("a 10-slide deck", "a settings modal") to the underlying invariant ("resolve 3 investor doubts in 180 seconds").
 2. **Step across:** look at that higher rung for a field that solved that invariant better (for example, investigative reporting or mission control).
 3. **Step down:** land back on a concrete build that keeps the invariant and drops stale habits.
-
-### First-Principles Strip
-
-1. Separate hard constraints (physics, latency, law, budget, user time) from inherited conventions.
-2. Clear the slate down to hard constraints only.
-3. Rebuild at least one variant from hard constraints alone. Race it head-to-head against the conventional variant.
 
 ## Engine 3: Cross-domain mechanism transfer
 
@@ -108,6 +125,7 @@ Keep sharp disagreements visible instead of averaging them into polite consensus
 | Symptom in Step 2 or Step 4 | Engine to run | Concrete output added |
 |---|---|---|
 | Variants feel safe or look alike | Engine 1 (Rule Inversion + Tail Filter) | At least 2 non-obvious (<10% likelihood) briefs |
-| Stuck inside the literal request format | Engine 2 (Ladder + First-Principles Strip) | 1 invariant-driven variant from hard constraints |
+| Requirement feels bloated or unnecessary | Engine 2 (Delete First + Assumption Audit) | 1 deletion or zero-step variant raced against additive builds |
+| Stuck inside the literal request format | Engine 2 (Bedrock Reconstruction + Ladder) | 1 invariant-driven variant rebuilt from hard truths alone |
 | Local optimum on workflow or UI mechanics | Engine 3 (Mechanism Import + Grid) | 1 cross-domain hybrid tested head-to-head |
 | Top candidate feels brittle before lock | Engine 4 (Pre-Mortem + 3-Lens Council) | Top 2 kill-risks mitigated or tested |
