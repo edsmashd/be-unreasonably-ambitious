@@ -4,7 +4,7 @@ description: Scales a task past what anyone would ask of a human helper, and pro
 license: MIT
 metadata:
   author: Edward
-  version: "4.2.0"
+  version: "4.2.1"
   extends: https://github.com/robonuggets/be-ambitious (RoboNuggets, MIT, Copyright (c) 2026 RoboNuggets)
   ideas_from: "https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/ (Felix Rieseberg); lateral-thinking by ysskrishna (MIT); first-principles-thinking protocols (Delete First, Socratic Assumption Audit, Five Whys, Bedrock Reconstruction)"
   inspiration: "Thorsten Ball (@thorstenball, 23 Oct 2026) https://x.com/i/status/2113647306998264109 ('Don't forget: you're no longer working with humans' / 'Be unreasonable'), https://registerspill.thorstenball.com/p/joy-and-curiosity-99 , https://ampcode.com/notes/what-i-want-to-tell-you-about-orbs , https://ampcode.com/time-capsules/6"
@@ -55,7 +55,7 @@ Walk the five steps below in order. Read a reference file only at the step that 
 
 1. Write the plan for a normal, excellent job. Keep it to a few lines.
 2. Name three or more things beyond it that a human team would skip for cost or politeness. Use [references/field-guide.md](references/field-guide.md) for ideas in this domain. Each one must serve selection, coverage, reach or depth. If your plan fits in one ordinary pass, you did not stretch.
-3. Start from the largest plan that a person with great taste would find exciting. Then cut each item that would not change a decision or catch a failure.
+3. Start from the largest plan that a person with great taste would find exciting. Then cut each item that would not change a decision or catch a failure. Ignore how long a human team would take, or how they would phase this into a watered-down v1. Show the full, ambitious end-state and what it takes to build that directly.
 4. Choose the types that change the plan. Most tasks need two or three. See [references/levers.md](references/levers.md).
    - **Multiplicity:** what would I make if making were free? (orthogonal variants with tail ideas, combinator comparison, coverage, reach, critique passes)
    - **Altitude:** what is the goal beyond the goal? Question whether the requirement should exist at all (delete first), audit assumptions to hard truths, then rebuild cleaner.

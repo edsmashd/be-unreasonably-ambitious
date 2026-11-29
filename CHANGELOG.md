@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.2.1
+- Step 2 of `SKILL.md`: ignore how long a human team would take, or how they would phase this into a watered-down v1. Show the full, ambitious end-state and what it takes to build that directly.
+- Synced version metadata to `4.2.1` across `SKILL.md`, `README.md`, `plugin.json`, and `marketplace.json`.
+
 ## 4.2.0
 - Elevated **Engine 2 (First Principles and Abstraction Ladder)** in `references/thinking-engines.md` with full first-principles thinking protocols:
   - **Phase 0: Delete First (Question the Requirement):** test whether a step, screen, or feature should exist at all, and race a lean deletion variant head-to-head against additive builds.
