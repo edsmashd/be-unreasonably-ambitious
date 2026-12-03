@@ -1,4 +1,4 @@
-# Be Unreasonably Ambitious (v4.2.0)
+# Be Unreasonably Ambitious (v4.2.1)
 
 **An agent skill that asks for what you would never ask a human helper, and proves the result.**
 
