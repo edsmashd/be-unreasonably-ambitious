@@ -7,8 +7,8 @@ https://github.com/anthropics/skills (skills/skill-creator/SKILL.md), https://su
 - name: max 64 chars, lowercase letters, numbers, hyphens. No "anthropic" or "claude". Gerund form suggested, not required.
 - description: non-empty, max 1,024 chars (API docs). Third person. Say what it does AND when to use it.
   skill-creator: make descriptions "a little bit pushy", because Claude tends to "undertrigger".
-  Help Center says "200 characters maximum". In practice the user's own claude.ai skills carry descriptions
-  up to 1,007 chars, so 1,024 is the working limit. Note this in the README.
+  Help Center says "200 characters maximum". In practice, skills uploaded to claude.ai carry descriptions
+  up to 1,007 characters, so 1,024 is the working limit.
 - Body: "Keep the SKILL.md body under 500 lines". Overview: level 2 "Under 5k tokens".
 - "Default assumption: Claude is already very smart. Only add context Claude doesn't already have."
 - skill-creator: "Explain the why". ALWAYS/NEVER in caps is "a yellow flag". Prefer the imperative form.
@@ -29,7 +29,7 @@ https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-m
 
 ## "Be unreasonable" post: NOT FOUND
 Searched: registerspill archive and Joy & Curiosity #92-#103 full text, ampcode.com notes and news, thorstenball.com,
-exact-phrase web searches. x.com not readable. Treat its exact lines as unverified; credit as "a post shared with the author".
+exact-phrase web searches. x.com not readable. Treat its exact lines as unverified; credit the idea without quoting lines that were not checked against a public source.
 Verified related lines by Thorsten Ball:
 - Joy & Curiosity #99 (12 Sep 2026) https://registerspill.thorstenball.com/p/joy-and-curiosity-99 :
   "give me irrefutable proof that this works. Dazzle me. Give me a video as proof, or something."

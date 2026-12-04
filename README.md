@@ -81,11 +81,11 @@ For ambition that makes the work better but not bigger, use the original [be-amb
 
 `be-unreasonably-ambitious` drives scale, divergence, and proof. Pair it with domain specialists when you want an even higher ceiling:
 
-- **Lateral Thinking & LLM Council (`founder-thinking` / `lateral-thinking`):** Deepen Step 2 divergence with dedicated `Po` and concept-fan passes, and convene a 5-advisor anonymized council for strategic forks and comparative taste picks.
-- **UI Design & Live Browser Critique (`ui-design` + browser tools):** Raise visual craft on Step 4 web variants, combinator views, responsive layout audits, and design-system polish.
-- **Deep Research & Fact-Checking (`research-and-verify`):** Run multi-pass primary-source research and an independent adversarial fact-check on claim-heavy decks, articles, and memos.
-- **Throwaway Prototyping & Domain Modeling (`engineering-craft`):** Spin up disposable prototypes to validate state models fast, and sharpen domain boundaries before committing code.
-- **Personal Voice (`voice`):** Ground copy, scripts, essays, and outbound variants in a real personal voice profile and run a de-AI humanization pass before delivery.
+- **Lateral thinking and a multi-advisor review:** Deepen Step 2 divergence with dedicated `Po` and concept-fan passes, and convene a 5-advisor anonymized council for strategic forks and comparative taste picks. Engine 1 already extends the public `lateral-thinking` skill by `ysskrishna` (MIT).
+- **UI design and live browser critique:** Raise visual craft on Step 4 web variants, combinator views, responsive layout audits, and design-system polish. Use the browser tools in the agent harness.
+- **Deep research and fact-checking:** Run multi-pass primary-source research and an independent adversarial fact-check on claim-heavy decks, articles, and memos.
+- **Throwaway prototyping and domain modeling:** Spin up disposable prototypes to validate state models fast, and sharpen domain boundaries before committing code.
+- **A personal voice profile:** Ground copy, scripts, essays, and outbound variants in a voice profile the user supplies, and run a de-AI humanization pass before delivery.
 
 ## Evidence
 

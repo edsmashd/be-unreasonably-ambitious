@@ -22,7 +22,7 @@ https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-m
 ## Thorsten Ball (the "not a human" framing)
 
 - X post (23 Oct 2026), https://x.com/i/status/2113647306998264109 (`@thorstenball`):
-  "Don't forget: you're no longer working with humans" (with the screenshot titled "Be unreasonable" showing prompts for 10 UI variations like Apple/Google/Teenage Engineering plus an interactive combinator site, an 8x8 test matrix with proof per cell, and an 8x race-condition retest). This post started the skill and was located in Edward's archive for v4.0.0.
+  "Don't forget: you're no longer working with humans" (with the screenshot titled "Be unreasonable" showing prompts for 10 UI variations like Apple/Google/Teenage Engineering plus an interactive combinator site, an 8x8 test matrix with proof per cell, and an 8x race-condition retest). This post started the skill. The public post was identified for the v4.0.0 credit.
 - Joy & Curiosity #99 (12 Sep 2026), https://registerspill.thorstenball.com/p/joy-and-curiosity-99 :
   "give me irrefutable proof that this works. Dazzle me. Give me a video as proof, or something."
 - "What I want to tell you about orbs", https://ampcode.com/notes/what-i-want-to-tell-you-about-orbs :

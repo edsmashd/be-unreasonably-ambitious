@@ -9,7 +9,7 @@
   - **Phase 0: Delete First (Question the Requirement):** test whether a step, screen, or feature should exist at all, and race a lean deletion variant head-to-head against additive builds.
   - **Three-Bucket Assumption Audit and Five Whys:** classify every baked-in constraint into Hard truths, Soft conventions, or Unverified beliefs, and run a fast Five Whys drill to expose phantom constraints.
   - **Bedrock Reconstruction:** clear the slate to hard truths alone and rebuild at least 1 clean variant upward without copying templates.
-- Implemented the v4.1.0 Neon Friction Log fix across `SKILL.md` Step 2.5 and `references/thinking-engines.md`: in Prompt Mode, translate only the 1 or 2 engines that break the stated bottleneck into plain task instructions without dumping framework labels or stacking all four engines into a spec wall.
+- Implemented the v4.1.0 prompt-mode friction fix across `SKILL.md` Step 2.5 and `references/thinking-engines.md`: in Prompt Mode, translate only the 1 or 2 engines that break the stated bottleneck into plain task instructions without dumping framework labels or stacking all four engines into a spec wall.
 - Synced version metadata to `4.2.0` across `SKILL.md`, `README.md`, `plugin.json`, and `marketplace.json`.
 
 ## 4.1.0
