@@ -8,7 +8,7 @@ https://github.com/anthropics/skills (skills/skill-creator/SKILL.md), https://su
 - description: non-empty, max 1,024 chars (API docs). Third person. Say what it does AND when to use it.
   skill-creator: make descriptions "a little bit pushy", because Claude tends to "undertrigger".
   Help Center says "200 characters maximum". In practice, skills uploaded to claude.ai carry descriptions
-  up to 1,007 chars, so 1,024 is the working limit. Note this in the README.
+  up to 1,007 characters, so 1,024 is the working limit.
 - Body: "Keep the SKILL.md body under 500 lines". Overview: level 2 "Under 5k tokens".
 - "Default assumption: Claude is already very smart. Only add context Claude doesn't already have."
 - skill-creator: "Explain the why". ALWAYS/NEVER in caps is "a yellow flag". Prefer the imperative form.
