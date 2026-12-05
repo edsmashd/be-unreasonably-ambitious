@@ -5,6 +5,8 @@ Read this file at Step 5, before you deliver. Read it also when a run feels stuc
 ## Contents
 
 - The timid job
+- The reasonable job
+- Target ceremony
 - Claiming before doing
 - Quota thinking
 - Mode collapse
@@ -26,6 +28,18 @@ Read this file at Step 5, before you deliver. Read it also when a run feels stuc
 - **Sign:** a normal job with a long report on top. The plan fits in one ordinary pass.
 - **Cause:** restraint clauses used as an excuse. In early tests, every agent started small this way.
 - **Fix:** run the stretch in Step 2. If the user typed the slash command, use restraint only for trivial tasks.
+
+## The reasonable job
+
+- **Sign:** every target sits within 2x of what the brief asked for, and the plan reads sensible. Nothing in it would make an expert look twice.
+- **Cause:** sizing the job to the request, or treating the brief's own target as the ceiling.
+- **Fix:** run the magnitude pass in Step 2. Measure the baseline, then set an unreasonable target at least 10x better on each measurable dimension, each with a judge. Quota thinking is about counts. Targets are measured outcomes and should be bold.
+
+## Target ceremony
+
+- **Sign:** a multiple on something nobody measured (a speculative 100x on a production bug), game-feel targets set before you have seen the page, or a contract full of stacked adjectives.
+- **Cause:** reading "aim an order of magnitude past the brief" as "write big numbers and feel words into every plan".
+- **Fix:** measure the baseline before you name a number. For work you cannot measure, name the reference to beat. Use feel checks only on work people see or use, chosen after reading the material. State the target in one line.
 
 ## Claiming before doing
 
@@ -69,7 +83,7 @@ Read this file at Step 5, before you deliver. Read it also when a run feels stuc
 ## Ceremony and preamble bloat
 
 - **Sign:** an eight-line contract and a six-part report for a small result.
-- **Fix:** fit the length to the job. A small job needs three contract lines and one line per report item.
+- **Fix:** fit the length to the job. A small job needs four contract lines (Deliver, Target, Judge, Stop) and one line per report item.
 
 ## Waiting for a reply that cannot come
 

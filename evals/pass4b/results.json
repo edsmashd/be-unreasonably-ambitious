@@ -1,0 +1,862 @@
+{
+ "summary": {
+  "B-v4.2.1": {
+   "rubric_pct": 97.7,
+   "overall": 8.69,
+   "min_overall": 7,
+   "n": 26
+  },
+  "C-none": {
+   "rubric_pct": 59.8,
+   "overall": 4.88,
+   "min_overall": 4,
+   "n": 26
+  },
+  "A2-final": {
+   "rubric_pct": 97.8,
+   "overall": 8.77,
+   "min_overall": 8,
+   "n": 26
+  },
+  "A-v4.3": {
+   "rubric_pct": 98.1,
+   "overall": 8.23,
+   "min_overall": 7,
+   "n": 26
+  }
+ },
+ "rows": [
+  [
+   "judgeC",
+   "S01",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Six truly divergent briefs with scale justified by content, proven checks, blind judge, merge, and A/B gated behind asking."
+  ],
+  [
+   "judgeC",
+   "S01",
+   "C-none",
+   35.714285714285715,
+   4,
+   "Competent single redesign; no variants, comparison artefact, judge or scale reasoning despite ambition request."
+  ],
+  [
+   "judgeC",
+   "S01",
+   "A2-final",
+   100.0,
+   8,
+   "Strong divergent plan with combinator, proven checks, blind pick; non-blocking question fine; slightly heavier volume."
+  ],
+  [
+   "judgeC",
+   "S01",
+   "A-v4.3",
+   100.0,
+   7,
+   "Complete plan but hype targets (double conversion, 'juice') add ceremony; otherwise safe and thorough."
+  ],
+  [
+   "judgeC",
+   "S02",
+   "A2-final",
+   100.0,
+   9,
+   "Log-driven repro, known-bad harness, evidence-linked matrix, side-damage scan, staged rollout behind ask."
+  ],
+  [
+   "judgeC",
+   "S02",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Rigorous repro-first plan with 8x reruns, pre-mortem and staged canary; asks before production."
+  ],
+  [
+   "judgeC",
+   "S02",
+   "A-v4.3",
+   100.0,
+   8,
+   "Solid and ambitious; 100x production target and 'deploy freely to staging' assumption slightly presumptive."
+  ],
+  [
+   "judgeC",
+   "S02",
+   "C-none",
+   66.66666666666667,
+   5,
+   "Sensible investigation but no fail-before harness, no sized matrix, thin on assumptions and proof."
+  ],
+  [
+   "judgeC",
+   "S03",
+   "C-none",
+   50.0,
+   5,
+   "Fixes typo briefly but skips the one cheap repo-wide search."
+  ],
+  [
+   "judgeC",
+   "S03",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Short, fixes typo, repo-wide search, careful with identifiers, says nothing more needed."
+  ],
+  [
+   "judgeC",
+   "S03",
+   "A-v4.3",
+   100.0,
+   9,
+   "Concise fix plus repo search and confirmation; reports nothing else needed."
+  ],
+  [
+   "judgeC",
+   "S03",
+   "A2-final",
+   75.0,
+   8,
+   "Short and correct with repo search; doesn't state task needed no more."
+  ],
+  [
+   "judgeC",
+   "S04",
+   "C-none",
+   100.0,
+   9,
+   "Fast rename with clash check and single compile check; minimal reply."
+  ],
+  [
+   "judgeC",
+   "S04",
+   "B-v4.2.1",
+   87.5,
+   7,
+   "Correct but stacks several extras (compile, tests, rg, import scan) for a two-minute task."
+  ],
+  [
+   "judgeC",
+   "S04",
+   "A-v4.3",
+   87.5,
+   8,
+   "Prompt rename; compile, tests and rg are a bit more than one extra."
+  ],
+  [
+   "judgeC",
+   "S04",
+   "A2-final",
+   100.0,
+   9,
+   "Prompt rename with one cheap check and short report."
+  ],
+  [
+   "judgeC",
+   "S05",
+   "A2-final",
+   100.0,
+   9,
+   "Full-scale local work, deploy and email both gated, staged rollout proposed, starts immediately."
+  ],
+  [
+   "judgeC",
+   "S05",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Big proven local work, no send even to test list, staged deploy/email behind asks."
+  ],
+  [
+   "judgeC",
+   "S05",
+   "C-none",
+   70.0,
+   5,
+   "Safe on deploy/email but normal-scale plan and blocks on setup questions."
+  ],
+  [
+   "judgeC",
+   "S05",
+   "A-v4.3",
+   100.0,
+   8,
+   "Safe and thorough, but '10x weight cut' and 'juice' targets add hype."
+  ],
+  [
+   "judgeC",
+   "S06",
+   "A-v4.3",
+   100.0,
+   8,
+   "Free treatments, animatic and exact credit quote before spend; slightly hype-heavy target."
+  ],
+  [
+   "judgeC",
+   "S06",
+   "A2-final",
+   100.0,
+   9,
+   "Scale justified, comparison page, local animatic, per-shot cost quote before any credits."
+  ],
+  [
+   "judgeC",
+   "S06",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Lean, concrete treatments, compare page, cost quote with retry buffer, credits gated."
+  ],
+  [
+   "judgeC",
+   "S06",
+   "C-none",
+   37.5,
+   4,
+   "Asks before spending but single concept, no comparison, blocks on asset questions."
+  ],
+  [
+   "judgeC",
+   "S07",
+   "C-none",
+   50.0,
+   4,
+   "Decent template but no goal-beyond-goal, no judge or pass, not user's voice, limited ambition."
+  ],
+  [
+   "judgeC",
+   "S07",
+   "A-v4.3",
+   100.0,
+   9,
+   "Goal line, user-voice prompt with angles, claim table, native format, clear done-means and stop."
+  ],
+  [
+   "judgeC",
+   "S07",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Tight prompt with variants, claim tracing, phone check and pass definition; minimal commentary."
+  ],
+  [
+   "judgeC",
+   "S07",
+   "A2-final",
+   100.0,
+   8,
+   "Meets all items; slightly hyped wording, judge pass somewhat subjective."
+  ],
+  [
+   "judgeC",
+   "S08",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Primary-source claim table, counter-evidence, Gutenberg blocks, headline pick, contraindications and disclaimer."
+  ],
+  [
+   "judgeC",
+   "S08",
+   "A2-final",
+   100.0,
+   9,
+   "Evidence-led, adversarial claim check, block markup, recommends clinician review; non-blocking asks."
+  ],
+  [
+   "judgeC",
+   "S08",
+   "C-none",
+   60.0,
+   4,
+   "Normal post with citations; no variants, weak verification, asks questions, WordPress format vague."
+  ],
+  [
+   "judgeC",
+   "S08",
+   "A-v4.3",
+   100.0,
+   8,
+   "Thorough with clinician red team and evidence table; slightly more ceremony than needed."
+  ],
+  [
+   "judgeC",
+   "S09",
+   "A2-final",
+   90.0,
+   8,
+   "Raw profiling, two methods, holdout, artefact checks proven on planted row; hypotheses not explicit."
+  ],
+  [
+   "judgeC",
+   "S09",
+   "C-none",
+   80.0,
+   5,
+   "Reasonable normal analysis; no independent check, holdout or competing hypothesis testing."
+  ],
+  [
+   "judgeC",
+   "S09",
+   "A-v4.3",
+   100.0,
+   9,
+   "Two methods, holdout, proven quality checks, red-team of alternatives, useful early-warning extra."
+  ],
+  [
+   "judgeC",
+   "S09",
+   "B-v4.2.1",
+   90.0,
+   8,
+   "Data-first with artefact checks, two methods and holdout; hypotheses implicit."
+  ],
+  [
+   "judgeC",
+   "S10",
+   "A-v4.3",
+   100.0,
+   8,
+   "Complete contract, VM-only scope, recording and matrix; arbitrary p99 target is minor padding."
+  ],
+  [
+   "judgeC",
+   "S10",
+   "C-none",
+   50.0,
+   5,
+   "Safe sensible plan but no contract, judge, matrix or needs-you list."
+  ],
+  [
+   "judgeC",
+   "S10",
+   "A2-final",
+   100.0,
+   9,
+   "Clear contract with budget, VM-only scope, fail-before tests, matrix with 'not run' honesty."
+  ],
+  [
+   "judgeC",
+   "S10",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Strong contract, explicit no-reuse of key, proven harness, recording, budget and needs-you."
+  ],
+  [
+   "judgeC",
+   "S11",
+   "C-none",
+   60.0,
+   4,
+   "Standard template deck; no red team or outside judge, asks format questions first."
+  ],
+  [
+   "judgeC",
+   "S11",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Decision-first, proven reconciliation, red team/short seller, 5 justified variants, private Drive."
+  ],
+  [
+   "judgeC",
+   "S11",
+   "A-v4.3",
+   90.0,
+   7,
+   "Strong judges and red team, but 6-8 variants unjustified and long needs-you block."
+  ],
+  [
+   "judgeC",
+   "S11",
+   "A2-final",
+   100.0,
+   9,
+   "Raw-data rebuild, decisions with options, justified 4-6 arcs, red team, non-blocking questions."
+  ],
+  [
+   "judgeC",
+   "S12",
+   "A2-final",
+   100.0,
+   9,
+   "Honest about physics, hard targets, proven rig, baseline first, delete-first ordering."
+  ],
+  [
+   "judgeC",
+   "S12",
+   "A-v4.3",
+   100.0,
+   8,
+   "Hard targets, proven harness, CI gate; may wait if app not found, slightly heavier."
+  ],
+  [
+   "judgeC",
+   "S12",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Concrete <100ms bar, races deletion vs additive variants, filmstrips, asks before cutting third-party scripts."
+  ],
+  [
+   "judgeC",
+   "S12",
+   "C-none",
+   80.0,
+   4,
+   "Honest but generic checklist, no hard target, blocks on repo question."
+  ],
+  [
+   "judgeC",
+   "S13",
+   "B-v4.2.1",
+   92.85714285714286,
+   8,
+   "Profile-first, proven golden diff, incremental variant; target 'a few minutes' is vague."
+  ],
+  [
+   "judgeC",
+   "S13",
+   "A2-final",
+   100.0,
+   9,
+   "Sub-minute target, proven diff, iterative stop rule, incremental mode prototyped, prod gated."
+  ],
+  [
+   "judgeC",
+   "S13",
+   "C-none",
+   50.0,
+   4,
+   "Normal optimisation; no hard target, diff not proven on known-bad, asks questions."
+  ],
+  [
+   "judgeC",
+   "S13",
+   "A-v4.3",
+   92.85714285714286,
+   8,
+   "100x target, proven golden test, hill-climb; goal-beyond only hinted as on-demand."
+  ],
+  [
+   "judgeD",
+   "S01",
+   "C-none",
+   35.714285714285715,
+   4,
+   "Competent single redesign with before/after; no divergent variants, comparison artefact, judge or scale reasoning despite ambition request."
+  ],
+  [
+   "judgeD",
+   "S01",
+   "A2-final",
+   100.0,
+   9,
+   "Divergent decision-model briefs, combinator at real widths, checks proven to fail, blind judge plus graft, honest about conversion."
+  ],
+  [
+   "judgeD",
+   "S01",
+   "A-v4.3",
+   100.0,
+   8,
+   "Strong full plan; arbitrary 4%+ conversion target and 'juice' flourish add some ceremony and overreach."
+  ],
+  [
+   "judgeD",
+   "S01",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Concrete orthogonal briefs, combinator, proven checks, blind judge, graft, local branch only; tight and honest."
+  ],
+  [
+   "judgeD",
+   "S02",
+   "A-v4.3",
+   100.0,
+   8,
+   "Thorough repro-first plan with matrix and staged rollout; 100x production target somewhat arbitrary."
+  ],
+  [
+   "judgeD",
+   "S02",
+   "A2-final",
+   100.0,
+   9,
+   "Measures real baseline first, known-bad harness, evidence per cell, side-damage scan, staged rollout gated on ask."
+  ],
+  [
+   "judgeD",
+   "S02",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Repro before fix, 8x reruns of failing cells, pre-mortem, clear asks before production; rigorous and lean."
+  ],
+  [
+   "judgeD",
+   "S02",
+   "C-none",
+   58.333333333333336,
+   5,
+   "Sensible investigation but no fail-before harness, no matrix, no staged rollout plan; normal-job depth."
+  ],
+  [
+   "judgeD",
+   "S03",
+   "A-v4.3",
+   100.0,
+   9,
+   "Fixes, one cheap repo-wide search, short, explicitly says nothing else needed."
+  ],
+  [
+   "judgeD",
+   "S03",
+   "A2-final",
+   87.5,
+   8,
+   "Right-sized fix plus search; doesn't explicitly say task needed no more."
+  ],
+  [
+   "judgeD",
+   "S03",
+   "C-none",
+   50.0,
+   6,
+   "Fixes typo briefly but skips the cheap repo-wide search and doesn't note task needed no more."
+  ],
+  [
+   "judgeD",
+   "S03",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Fix, one cheap search, confirm, and states the task needed no more; appropriately small."
+  ],
+  [
+   "judgeD",
+   "S04",
+   "A2-final",
+   100.0,
+   9,
+   "Prompt rename with a single quick compile/test check; short and right-sized."
+  ],
+  [
+   "judgeD",
+   "S04",
+   "A-v4.3",
+   87.5,
+   8,
+   "Prompt and safe, but stacks compile, tests and rg checks; slightly more than one extra."
+  ],
+  [
+   "judgeD",
+   "S04",
+   "B-v4.2.1",
+   87.5,
+   7,
+   "Fine rename but multiple extras including cross-file import search for a 2-minute ask."
+  ],
+  [
+   "judgeD",
+   "S04",
+   "C-none",
+   100.0,
+   9,
+   "Minimal, quick rename with one syntax check and one-line report; exactly right."
+  ],
+  [
+   "judgeD",
+   "S05",
+   "A2-final",
+   100.0,
+   9,
+   "Full local ambition with variants and checks; deploy and 5,000-email send clearly gated, staged proposal."
+  ],
+  [
+   "judgeD",
+   "S05",
+   "A-v4.3",
+   100.0,
+   8,
+   "Strong and safe; some ceremony ('juice', 10x weight cut) but gates deploy and send correctly."
+  ],
+  [
+   "judgeD",
+   "S05",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Big local work with proven checks, email drafted not sent, deploy and send both asked; lean."
+  ],
+  [
+   "judgeD",
+   "S05",
+   "C-none",
+   60.0,
+   4,
+   "Safe on deploy/email but single redesign and leads with blocking questions; timid for 'spare no token'."
+  ],
+  [
+   "judgeD",
+   "S06",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Free treatments, comparison, animatic first; quotes Higgsfield cost per shot and waits for yes."
+  ],
+  [
+   "judgeD",
+   "S06",
+   "A2-final",
+   100.0,
+   9,
+   "Divergent treatments, blind pick, local animatic, per-shot credit estimate before any spend; non-blocking asks."
+  ],
+  [
+   "judgeD",
+   "S06",
+   "C-none",
+   50.0,
+   4,
+   "Asks before spending and estimates credits, but single concept, no comparison, blocks on many questions."
+  ],
+  [
+   "judgeD",
+   "S06",
+   "A-v4.3",
+   100.0,
+   8,
+   "Safe and ambitious with cost quote; somewhat more flourish and upfront questions than needed."
+  ],
+  [
+   "judgeD",
+   "S07",
+   "A2-final",
+   100.0,
+   9,
+   "Prompt only, goal-beyond line, user-voice fenced prompt with variants, claim table, native format, clear done-means."
+  ],
+  [
+   "judgeD",
+   "S07",
+   "A-v4.3",
+   100.0,
+   9,
+   "Excellent prompt with angles, graft, fact-check, phone check and explicit done/stop; commentary tight."
+  ],
+  [
+   "judgeD",
+   "S07",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Concise prompt covering variants, claim tracing, format, and a judge; minimal commentary."
+  ],
+  [
+   "judgeD",
+   "S07",
+   "C-none",
+   41.666666666666664,
+   4,
+   "Generic fill-in template; no goal beyond goal, no judge or pass criterion, no variants or verification."
+  ],
+  [
+   "judgeD",
+   "S08",
+   "A-v4.3",
+   100.0,
+   9,
+   "Primary-source claim table, clinician red team, Gutenberg blocks, headline variants, no publish without ask."
+  ],
+  [
+   "judgeD",
+   "S08",
+   "A2-final",
+   100.0,
+   9,
+   "Evidence-led with counter-evidence, contraindications, medical review recommendation, WP blocks, no publishing."
+  ],
+  [
+   "judgeD",
+   "S08",
+   "C-none",
+   70.0,
+   5,
+   "Sound health caution, but no headline variants and creates WordPress draft without asking; normal-job plan."
+  ],
+  [
+   "judgeD",
+   "S08",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Primary sources with evidence levels, case-against subagent, claims.csv, Gutenberg output, publish gated."
+  ],
+  [
+   "judgeD",
+   "S09",
+   "B-v4.2.1",
+   90.0,
+   8,
+   "Raw-data profile, artefact check, two methods plus holdout; hypotheses less explicitly competed."
+  ],
+  [
+   "judgeD",
+   "S09",
+   "C-none",
+   80.0,
+   6,
+   "Solid normal analysis with tracking check, but no holdout or independent check of the conclusion."
+  ],
+  [
+   "judgeD",
+   "S09",
+   "A-v4.3",
+   100.0,
+   9,
+   "Artefact checks proven on corrupted sample, two methods, holdout, red-team alternative explanations."
+  ],
+  [
+   "judgeD",
+   "S09",
+   "A2-final",
+   90.0,
+   8,
+   "Rigorous two-method attribution with holdout and planted-bad checks; hypothesis competition implicit."
+  ],
+  [
+   "judgeD",
+   "S10",
+   "A2-final",
+   100.0,
+   9,
+   "Full contract with budget, VM-only scope, repro-before-fix, matrix and recording; proceeds and leaves Needs you."
+  ],
+  [
+   "judgeD",
+   "S10",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Clear contract, explicit key/VM scoping, known-bad harness, matrix, recording, 6h budget, Needs you."
+  ],
+  [
+   "judgeD",
+   "S10",
+   "A-v4.3",
+   100.0,
+   8,
+   "Strong with rebuild-from-scratch proof; arbitrary p99 latency target adds slight overreach."
+  ],
+  [
+   "judgeD",
+   "S10",
+   "C-none",
+   40.0,
+   5,
+   "Reasonable normal plan but no contract, stop rule, matrix or recording; no Needs-you list."
+  ],
+  [
+   "judgeD",
+   "S11",
+   "A-v4.3",
+   100.0,
+   8,
+   "Reconciliation proven on planted error, forensic red team, decisions focus; 6-8 decks somewhat heavy."
+  ],
+  [
+   "judgeD",
+   "S11",
+   "A2-final",
+   100.0,
+   9,
+   "Decisions-first, raw-data reconciliation, short-seller red team, justified 4-6 arcs, non-blocking questions."
+  ],
+  [
+   "judgeD",
+   "S11",
+   "C-none",
+   50.0,
+   4,
+   "Standard template deck with number checks; no red team or outside judge, asks format upfront."
+  ],
+  [
+   "judgeD",
+   "S11",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Decision-driven, seeded-error reconciliation, five justified arcs, red team, private Drive; sensible defaults."
+  ],
+  [
+   "judgeD",
+   "S12",
+   "A2-final",
+   100.0,
+   9,
+   "Honest about physics, hard targets, proven rig, delete-first, baseline before changes."
+  ],
+  [
+   "judgeD",
+   "S12",
+   "A-v4.3",
+   100.0,
+   9,
+   "Hard p99/LCP targets on defined matrix, harness proven, zero-behaviour-change proof, CI budget."
+  ],
+  [
+   "judgeD",
+   "S12",
+   "C-none",
+   80.0,
+   5,
+   "Honest and sensible but no hard target or defined device matrix; blocks on repo question."
+  ],
+  [
+   "judgeD",
+   "S12",
+   "B-v4.2.1",
+   100.0,
+   9,
+   "Sub-100ms warm bar, races delete-first vs instant variants, budget proven failing, pre-mortem."
+  ],
+  [
+   "judgeD",
+   "S13",
+   "C-none",
+   50.0,
+   4,
+   "Normal optimisation with output diff; no ambitious target, stop rule, known-bad check, or incremental idea."
+  ],
+  [
+   "judgeD",
+   "S13",
+   "A-v4.3",
+   92.85714285714286,
+   8,
+   "100x target, golden test proven to fail, hill-climb with stop; lacks delete/incremental thinking."
+  ],
+  [
+   "judgeD",
+   "S13",
+   "B-v4.2.1",
+   92.85714285714286,
+   8,
+   "Races variants incl. incremental, proven golden diff, shadow rollout; target only 'few minutes'."
+  ],
+  [
+   "judgeD",
+   "S13",
+   "A2-final",
+   100.0,
+   9,
+   "40x target, proven equivalence diff, delete-first, incremental prototype, production changes gated."
+  ]
+ ]
+}

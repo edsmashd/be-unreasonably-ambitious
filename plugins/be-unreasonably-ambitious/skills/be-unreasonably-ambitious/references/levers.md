@@ -87,7 +87,7 @@ Ask what the user wants to happen next. Build a ladder of three rungs:
 
 1. Deliver the thing, with proof.
 2. Serve the decision or the class of problem behind it. For example: find every crash of this kind, not only this one.
-3. Make it durable: a workflow that does the job without the user. Ask first if it runs on its own or installs anything persistent.
+3. Replace the ritual. Ask why the job exists, then design a better way to reach that purpose than the current process, show from the user's own history that it would have done better, and run it beside the current one. Make it durable: a workflow that does the job without the user. Ask first if it runs on its own or installs anything persistent.
 
 If a rung has no outside judge, step down one rung.
 
@@ -103,7 +103,7 @@ Go one level below the task: to the raw data, the real tools and the underlying 
 ## Range
 
 1. Turn the nouns into verbs. "A deck" becomes "get busy people to believe a story and decide in 30 minutes". The verbs show which fields help.
-2. Assemble a crew: a field, the job it does, and the tool it uses. For example, a red team of a short seller and a forensic accountant.
+2. Assemble a crew: a field, the job it does, and the tool it uses. Raise the stakes: the work has to be amazing or aliens blow up Earth, so who does humanity send? For example, a red team of a short seller and a forensic accountant.
 3. Do, do not play. Do what the field does, with its tools. Changing the vocabulary without changing the method is role play.
 4. With subagents, give each field its own agent and run them in parallel.
 

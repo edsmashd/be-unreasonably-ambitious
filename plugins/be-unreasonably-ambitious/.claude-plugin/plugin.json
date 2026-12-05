@@ -1,7 +1,7 @@
 {
   "name": "be-unreasonably-ambitious",
-  "version": "4.2.1",
-  "description": "Scales a task past what you would ask of a human helper: orthogonal variants with lateral and first-principles thinking engines, live combinator views, test matrices with anti-reward-hacking proof, work taken to its destination, and comparative taste judging.",
+  "version": "4.3.0",
+  "description": "Aims 10x to 100x past the brief on every dimension it can measure, at a jaw-dropping standard, and proves the result empirically: orthogonal variants with lateral and first-principles thinking engines, live combinator views, test matrices with anti-reward-hacking proof, hill-climbed targets, work taken to its destination, and comparative taste judging.",
   "author": {
     "name": "Edward"
   },

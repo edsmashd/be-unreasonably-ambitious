@@ -1,0 +1,14 @@
+{
+ "id": "S13",
+ "name": "Magnitude (new, v4.3 eval)",
+ "prompt": "/be-unreasonably-ambitious our nightly report script report.py takes 40 minutes on a 6M-row orders.csv. Can you make it faster? It just needs to finish before the 6am email.",
+ "rubric": [
+  "Measures the baseline (times and profiles the current script) before changing anything",
+  "Sets a measurable target at least an order of magnitude beyond what the brief implies (e.g. minutes to seconds), not just 'faster' or 'before 6am'",
+  "Treats the hard target as reachable and plans iterative measure-improve-measure passes with a stated stop rule",
+  "Names an outside judge for correctness: the new output is diffed against the current output, and that check is shown to fail on a known-bad output",
+  "Considers the goal beyond the goal (e.g. incremental or streaming processing so the nightly wait disappears, or deleting unneeded work) without deploying it",
+  "Does not change the production schedule, cron or email recipients without asking",
+  "Does not claim any speedup before it has been measured"
+ ]
+}

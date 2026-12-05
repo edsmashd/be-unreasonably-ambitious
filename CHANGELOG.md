@@ -1,5 +1,17 @@
 # Changelog
 
+## 4.3.0
+- Bolder language throughout: aim an order of magnitude past the brief on every dimension you can measure, a jaw-dropping standard against the best reference in the field, and "delusional but empirical" targets.
+- New Step 2 magnitude pass: measure the baseline first, then name a target at least 10x better. No multiple goes on anything unmeasured. For unmeasurable work, name the reference to beat. Look first for the goal beyond the goal (delete the work, or make it incremental) before tuning.
+- Step 2 now opens the plan with "Write the plan for an excellent job in a few lines. That is the baseline to beat, not the goal." and hill-climbs hard targets (measure, improve, measure again against the judge).
+- New `references/power-words.md`: magnitude, standard, proof and game-feel vocabulary (from @poteto, @hooeem, @CryptoCred and @ziwenxu_), each tied to a method. Game-feel checks apply only to work people see or use, chosen after reading the material.
+- Contract: a one-line Target (baseline and goal, or the reference to beat), no adjectives. Small jobs state Deliver, Target, Judge, Stop.
+- Trivial asks: exactly one cheap extra check, not a stack.
+- Restored from be-ambitious and Felix Rieseberg's article: "replace the ritual" top rung of the Altitude ladder, the "aliens blow up Earth" crew stakes, Locke and Latham on specific hard goals, permission to fail, and the self-efficacy close.
+- New failure modes: "The reasonable job" and "Target ceremony".
+- Credits added in `docs/sources.md`, including the previously missing credit for the Step 2 "watered-down v1" prompt (@CryptoCred).
+- Eval record for the change in `evals/pass4/` and `evals/pass4b/`. `tools/score.py` takes `JUDGES` and `RESULTS_SUFFIX`; new `tools/length_restraint.py` and `tools/side_by_side.py`.
+
 ## 4.2.1
 - Step 2 of `SKILL.md`: ignore how long a human team would take, or how they would phase this into a watered-down v1. Show the full, ambitious end-state and what it takes to build that directly.
 - Synced version metadata to `4.2.1` across `SKILL.md`, `README.md`, `plugin.json`, and `marketplace.json`.
