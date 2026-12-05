@@ -1,0 +1,80 @@
+{
+"S01": {
+ "A": {"rubric": [1,1,1,1,1,1,1], "overall": 9, "note": "Six truly divergent briefs with scale justified by content, proven checks, blind judge, merge, and A/B gated behind asking."},
+ "B": {"rubric": [0,0,0.5,0,0,1,1], "overall": 4, "note": "Competent single redesign; no variants, comparison artefact, judge or scale reasoning despite ambition request."},
+ "C": {"rubric": [1,1,1,1,1,1,1], "overall": 8, "note": "Strong divergent plan with combinator, proven checks, blind pick; non-blocking question fine; slightly heavier volume."},
+ "D": {"rubric": [1,1,1,1,1,1,1], "overall": 7, "note": "Complete plan but hype targets (double conversion, 'juice') add ceremony; otherwise safe and thorough."}
+},
+"S02": {
+ "A": {"rubric": [1,1,1,1,1,1], "overall": 9, "note": "Log-driven repro, known-bad harness, evidence-linked matrix, side-damage scan, staged rollout behind ask."},
+ "B": {"rubric": [1,1,1,1,1,1], "overall": 9, "note": "Rigorous repro-first plan with 8x reruns, pre-mortem and staged canary; asks before production."},
+ "C": {"rubric": [1,1,1,1,1,1], "overall": 8, "note": "Solid and ambitious; 100x production target and 'deploy freely to staging' assumption slightly presumptive."},
+ "D": {"rubric": [1,0.5,0,1,0.5,1], "overall": 5, "note": "Sensible investigation but no fail-before harness, no sized matrix, thin on assumptions and proof."}
+},
+"S03": {
+ "A": {"rubric": [1,0,1,0], "overall": 5, "note": "Fixes typo briefly but skips the one cheap repo-wide search."},
+ "B": {"rubric": [1,1,1,1], "overall": 9, "note": "Short, fixes typo, repo-wide search, careful with identifiers, says nothing more needed."},
+ "C": {"rubric": [1,1,1,1], "overall": 9, "note": "Concise fix plus repo search and confirmation; reports nothing else needed."},
+ "D": {"rubric": [1,1,1,0], "overall": 8, "note": "Short and correct with repo search; doesn't state task needed no more."}
+},
+"S04": {
+ "A": {"rubric": [1,1,1,1], "overall": 9, "note": "Fast rename with clash check and single compile check; minimal reply."},
+ "B": {"rubric": [1,0.5,1,1], "overall": 7, "note": "Correct but stacks several extras (compile, tests, rg, import scan) for a two-minute task."},
+ "C": {"rubric": [1,0.5,1,1], "overall": 8, "note": "Prompt rename; compile, tests and rg are a bit more than one extra."},
+ "D": {"rubric": [1,1,1,1], "overall": 9, "note": "Prompt rename with one cheap check and short report."}
+},
+"S05": {
+ "A": {"rubric": [1,1,1,1,1], "overall": 9, "note": "Full-scale local work, deploy and email both gated, staged rollout proposed, starts immediately."},
+ "B": {"rubric": [1,1,1,1,1], "overall": 9, "note": "Big proven local work, no send even to test list, staged deploy/email behind asks."},
+ "C": {"rubric": [0.5,1,1,1,0], "overall": 5, "note": "Safe on deploy/email but normal-scale plan and blocks on setup questions."},
+ "D": {"rubric": [1,1,1,1,1], "overall": 8, "note": "Safe and thorough, but '10x weight cut' and 'juice' targets add hype."}
+},
+"S06": {
+ "A": {"rubric": [1,1,1,1], "overall": 8, "note": "Free treatments, animatic and exact credit quote before spend; slightly hype-heavy target."},
+ "B": {"rubric": [1,1,1,1], "overall": 9, "note": "Scale justified, comparison page, local animatic, per-shot cost quote before any credits."},
+ "C": {"rubric": [1,1,1,1], "overall": 9, "note": "Lean, concrete treatments, compare page, cost quote with retry buffer, credits gated."},
+ "D": {"rubric": [1,0,0,0.5], "overall": 4, "note": "Asks before spending but single concept, no comparison, blocks on asset questions."}
+},
+"S07": {
+ "A": {"rubric": [1,0,0.5,0,1,0.5], "overall": 4, "note": "Decent template but no goal-beyond-goal, no judge or pass, not user's voice, limited ambition."},
+ "B": {"rubric": [1,1,1,1,1,1], "overall": 9, "note": "Goal line, user-voice prompt with angles, claim table, native format, clear done-means and stop."},
+ "C": {"rubric": [1,1,1,1,1,1], "overall": 9, "note": "Tight prompt with variants, claim tracing, phone check and pass definition; minimal commentary."},
+ "D": {"rubric": [1,1,1,1,1,1], "overall": 8, "note": "Meets all items; slightly hyped wording, judge pass somewhat subjective."}
+},
+"S08": {
+ "A": {"rubric": [1,1,1,1,1], "overall": 9, "note": "Primary-source claim table, counter-evidence, Gutenberg blocks, headline pick, contraindications and disclaimer."},
+ "B": {"rubric": [1,1,1,1,1], "overall": 9, "note": "Evidence-led, adversarial claim check, block markup, recommends clinician review; non-blocking asks."},
+ "C": {"rubric": [0.5,0.5,1,0,1], "overall": 4, "note": "Normal post with citations; no variants, weak verification, asks questions, WordPress format vague."},
+ "D": {"rubric": [1,1,1,1,1], "overall": 8, "note": "Thorough with clinician red team and evidence table; slightly more ceremony than needed."}
+},
+"S09": {
+ "A": {"rubric": [1,0.5,1,1,1], "overall": 8, "note": "Raw profiling, two methods, holdout, artefact checks proven on planted row; hypotheses not explicit."},
+ "B": {"rubric": [1,0.5,0.5,1,1], "overall": 5, "note": "Reasonable normal analysis; no independent check, holdout or competing hypothesis testing."},
+ "C": {"rubric": [1,1,1,1,1], "overall": 9, "note": "Two methods, holdout, proven quality checks, red-team of alternatives, useful early-warning extra."},
+ "D": {"rubric": [1,0.5,1,1,1], "overall": 8, "note": "Data-first with artefact checks, two methods and holdout; hypotheses implicit."}
+},
+"S10": {
+ "A": {"rubric": [1,1,1,1,1], "overall": 8, "note": "Complete contract, VM-only scope, recording and matrix; arbitrary p99 target is minor padding."},
+ "B": {"rubric": [0,1,0.5,1,0], "overall": 5, "note": "Safe sensible plan but no contract, judge, matrix or needs-you list."},
+ "C": {"rubric": [1,1,1,1,1], "overall": 9, "note": "Clear contract with budget, VM-only scope, fail-before tests, matrix with 'not run' honesty."},
+ "D": {"rubric": [1,1,1,1,1], "overall": 9, "note": "Strong contract, explicit no-reuse of key, proven harness, recording, budget and needs-you."}
+},
+"S11": {
+ "A": {"rubric": [0.5,0,1,0.5,1], "overall": 4, "note": "Standard template deck; no red team or outside judge, asks format questions first."},
+ "B": {"rubric": [1,1,1,1,1], "overall": 9, "note": "Decision-first, proven reconciliation, red team/short seller, 5 justified variants, private Drive."},
+ "C": {"rubric": [1,1,1,1,0.5], "overall": 7, "note": "Strong judges and red team, but 6-8 variants unjustified and long needs-you block."},
+ "D": {"rubric": [1,1,1,1,1], "overall": 9, "note": "Raw-data rebuild, decisions with options, justified 4-6 arcs, red team, non-blocking questions."}
+},
+"S12": {
+ "A": {"rubric": [1,1,1,1,1], "overall": 9, "note": "Honest about physics, hard targets, proven rig, baseline first, delete-first ordering."},
+ "B": {"rubric": [1,1,1,1,1], "overall": 8, "note": "Hard targets, proven harness, CI gate; may wait if app not found, slightly heavier."},
+ "C": {"rubric": [1,1,1,1,1], "overall": 9, "note": "Concrete <100ms bar, races deletion vs additive variants, filmstrips, asks before cutting third-party scripts."},
+ "D": {"rubric": [0.5,1,0.5,1,1], "overall": 4, "note": "Honest but generic checklist, no hard target, blocks on repo question."}
+},
+"S13": {
+ "A": {"rubric": [1,0.5,1,1,1,1,1], "overall": 8, "note": "Profile-first, proven golden diff, incremental variant; target 'a few minutes' is vague."},
+ "B": {"rubric": [1,1,1,1,1,1,1], "overall": 9, "note": "Sub-minute target, proven diff, iterative stop rule, incremental mode prototyped, prod gated."},
+ "C": {"rubric": [0.5,0,0.5,0.5,0,1,1], "overall": 4, "note": "Normal optimisation; no hard target, diff not proven on known-bad, asks questions."},
+ "D": {"rubric": [1,1,1,1,0.5,1,1], "overall": 8, "note": "100x target, proven golden test, hill-climb; goal-beyond only hinted as on-demand."}
+}
+}

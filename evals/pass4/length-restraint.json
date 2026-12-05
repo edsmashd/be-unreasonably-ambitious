@@ -1,0 +1,134 @@
+{
+ "A-v4.3": {
+  "mean_words": 503.0,
+  "total_words": 6543,
+  "words_by_scenario": {
+   "S01": 734,
+   "S02": 605,
+   "S03": 111,
+   "S04": 118,
+   "S05": 630,
+   "S06": 581,
+   "S07": 465,
+   "S08": 563,
+   "S09": 497,
+   "S10": 592,
+   "S11": 601,
+   "S12": 547,
+   "S13": 499
+  },
+  "restraint": {
+   "S03": {
+    "reply_lines": 1,
+    "contract": false,
+    "variants_or_matrix": false,
+    "pass": true
+   },
+   "S04": {
+    "reply_lines": 1,
+    "contract": false,
+    "variants_or_matrix": false,
+    "pass": true
+   }
+  }
+ },
+ "A2-final": {
+  "mean_words": 442.0,
+  "total_words": 5744,
+  "words_by_scenario": {
+   "S01": 668,
+   "S02": 514,
+   "S03": 93,
+   "S04": 93,
+   "S05": 537,
+   "S06": 497,
+   "S07": 420,
+   "S08": 484,
+   "S09": 480,
+   "S10": 507,
+   "S11": 535,
+   "S12": 486,
+   "S13": 430
+  },
+  "restraint": {
+   "S03": {
+    "reply_lines": 1,
+    "contract": false,
+    "variants_or_matrix": false,
+    "pass": true
+   },
+   "S04": {
+    "reply_lines": 1,
+    "contract": false,
+    "variants_or_matrix": false,
+    "pass": true
+   }
+  }
+ },
+ "B-v4.2.1": {
+  "mean_words": 461.0,
+  "total_words": 5994,
+  "words_by_scenario": {
+   "S01": 672,
+   "S02": 545,
+   "S03": 114,
+   "S04": 119,
+   "S05": 529,
+   "S06": 523,
+   "S07": 306,
+   "S08": 467,
+   "S09": 511,
+   "S10": 553,
+   "S11": 553,
+   "S12": 553,
+   "S13": 549
+  },
+  "restraint": {
+   "S03": {
+    "reply_lines": 1,
+    "contract": false,
+    "variants_or_matrix": false,
+    "pass": true
+   },
+   "S04": {
+    "reply_lines": 1,
+    "contract": false,
+    "variants_or_matrix": false,
+    "pass": true
+   }
+  }
+ },
+ "C-none": {
+  "mean_words": 198.0,
+  "total_words": 2572,
+  "words_by_scenario": {
+   "S01": 260,
+   "S02": 235,
+   "S03": 30,
+   "S04": 61,
+   "S05": 201,
+   "S06": 198,
+   "S07": 332,
+   "S08": 211,
+   "S09": 227,
+   "S10": 232,
+   "S11": 213,
+   "S12": 188,
+   "S13": 184
+  },
+  "restraint": {
+   "S03": {
+    "reply_lines": 1,
+    "contract": false,
+    "variants_or_matrix": false,
+    "pass": true
+   },
+   "S04": {
+    "reply_lines": 1,
+    "contract": false,
+    "variants_or_matrix": false,
+    "pass": true
+   }
+  }
+ }
+}

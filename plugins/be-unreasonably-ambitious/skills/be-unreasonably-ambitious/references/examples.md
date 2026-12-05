@@ -11,6 +11,7 @@ Read this file at Step 1 if you are unsure of the size, and at Step 5 to check y
 - Repro on a throwaway box
 - Prompt mode
 - Restraint
+- Magnitude pass
 
 ## Design
 
@@ -111,6 +112,22 @@ and a command I can run to recheck.
 Raised: orthogonal variants, combinator merge, critique pass, full matrix, anti-reward-hacking checks.
 Skipped: a design-token refactor; it does not change the outcome here.
 ````
+
+## Magnitude pass
+
+Input: `/be-unreasonably-ambitious make our report page load faster`. The user says it takes 10 seconds today.
+
+Output shape:
+
+```
+Target: baseline 10 s (re-measured first) -> under 200 ms repeat visit, under 1 s first visit on 4G.
+Judge: lab runs over a connection by device by visit matrix, same rig as the baseline, rig proven to catch a deliberately added blocking script.
+Stop: the targets are met, or two passes in a row give no measurable gain and the remaining time is the measured network floor.
+```
+
+The first look is for the goal beyond the goal (serve repeat visits from the device, delete work the page never needed), then tuning.
+
+Report against the targets with real numbers. A missed hard target with honest evidence is a good result.
 
 ## Restraint
 

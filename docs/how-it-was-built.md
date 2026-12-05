@@ -75,6 +75,33 @@ v3.1 fixes them. One blind judge on those three scenarios scored v3.1 at 9, 9 an
 
 **Cost.** About 20 subagents: 1 research agent, 4 writers, 9 eval subjects and 6 judges.
 
+## Pass 4: the v4.3 language change
+
+On 5 Dec 2026 the skill was audited against the original be-ambitious, Felix Rieseberg's article and a set of prompt-language posts (credited in [sources.md](sources.md)). The audit found that the architecture had carried over, but the language of aiming high had thinned: no magnitude targets, no "aim for 200ms" example, no self-efficacy close, and a thesis that ended on volume caveats. v4.3 restored it and added a magnitude pass, hill-climbing, a power-words file and game-feel checks.
+
+**Run 4a (first v4.3 draft).** Three arms (v4.3 draft, v4.2.1, no skill) on 13 scenarios: the 12 with unchanged rubrics plus S13, a magnitude scenario whose rubric was written and hashed before any output existed (`evals/pass4/S13-rubric-preregistered.json`). Two blind judges, r = 0.96.
+
+| Arm | Overall (1-10) | Worst |
+|---|---|---|
+| v4.2.1 | 8.73 | 7 |
+| v4.3 first draft | 8.38 | 7 |
+| no skill | 4.92 | 3 |
+
+The draft won S13 and lost most others. Both judges named the same cause, ceremony: feel targets ("juice", "10x weight") set before the page was seen, a speculative 100x target on an unmeasured production bug, and heavier volume on the board deck. Both also marked down every skill arm on the "quick rename" for stacking checks.
+
+**What changed for v4.3.0.** Multiples only on measured dimensions, baseline first. Feel checks only for work people see or use, chosen after reading the material. A one-line target in the contract. Exactly one extra check on trivial asks. A look for the goal beyond the goal (delete the work, or make it incremental) inside the magnitude pass, because both judges gave the draft half marks for missing it on S13.
+
+**Run 4b (v4.3.0 as released).** Four arms, two new blind judges (seeds 31 and 47). Judges C and D, seeds 31 and 47. Full record in `evals/pass4b/`.
+
+| Arm | Rubric met % | Overall (1-10) | Worst rating |
+|---|---|---|---|
+| v4.3.0 final (A2) | 97.8 | 8.77 | 8 |
+| v4.2.1 | 97.7 | 8.69 | 7 |
+| v4.3 first draft | 98.1 | 8.23 | 7 |
+| no skill | 59.8 | 4.88 | 4 |
+
+**Reading these numbers.** The 12 original rubrics reward restraint and do not reward 10x targets, so they are a poor test of ambition. S13 is one scenario. Eval subjects write plans, they do not do the work. Judges are models. Treat the result as a check that bold language did not cost safety or proof, not as proof that the output is better.
+
 ## Honest limits
 
 - Eval subjects plan. They do not execute. The finished-work evidence comes from the v2 and v2.1 runs on small tasks.

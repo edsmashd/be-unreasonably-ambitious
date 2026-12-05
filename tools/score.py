@@ -5,11 +5,15 @@ Reads evals/judgements/*.json and the matching evals/packets-seedN/key.json.
 Writes evals/results.md and evals/results.json.
 """
 import json, os, re, statistics as st, pathlib
+JUDGES = [j for j in os.environ.get("JUDGES", "").split(",") if j]  # e.g. JUDGES=judgeC,judgeD
+SUFFIX = os.environ.get("RESULTS_SUFFIX", "")  # e.g. RESULTS_SUFFIX=-4arm
 from collections import defaultdict
 
 ev = pathlib.Path(__file__).resolve().parent.parent / os.environ.get("EVALS_DIR", "evals")
 rows = []  # (judge, scenario, candidate, rubric_pct, overall)
 for f in sorted((ev / "judgements").glob("*.json")):
+    if JUDGES and f.stem.split("-")[0] not in JUDGES:
+        continue
     seed = re.search(r"seed(\d+)", f.name).group(1)
     key = json.loads((ev / f"packets-seed{seed}" / "key.json").read_text())
     data = json.loads(f.read_text())
@@ -52,6 +56,6 @@ lines += ["", "Per-scenario overall (mean across judges):", "",
 for s in sorted(sc):
     lines.append(f"| {s} | " + " | ".join(str(round(st.mean(sc[s][c]), 1)) if sc[s][c] else "-" for c in order) + " |")
 lines += ["", f"Inter-rater agreement: {agree}"]
-(ev / "results.md").write_text("\n".join(lines) + "\n")
-(ev / "results.json").write_text(json.dumps({"summary": res, "rows": rows}, indent=1))
+(ev / f"results{SUFFIX}.md").write_text("\n".join(lines) + "\n")
+(ev / f"results{SUFFIX}.json").write_text(json.dumps({"summary": res, "rows": rows}, indent=1))
 print("\n".join(lines))
